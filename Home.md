@@ -1,6 +1,6 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
-* [TPC 2019 Home Page](http://www.perlconference.us/tpc-2019-pit/))
+* [TPC 2019 Home Page](http://www.perlconference.us/tpc-2019-pit/)
 * [About Lightning Talks](https://perlconference.us/tpc-2019-pit/lightning-talks/)
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
