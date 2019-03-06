@@ -7,3 +7,4 @@ There's no agenda, no schedule or sign-up sheet. No age range or course requirem
 Just so I have an idea of attendance, sign up here:
 
 * [[DrForr]] Your humble guide.
+* [[GeekRuthie]] unless !$energy_level;
