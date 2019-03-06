@@ -10,11 +10,12 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 ## BOFs
 
-BOF stands for Birds of a Feather. These are informal get togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting!
+BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting!
 
 * [[Bad Movie Night]]
 * [[Perl 6 BOF]]
 * [[CPAN Pull Request Challenge BOF]]
+* [[Origami BOF]]
 
 ## Pre-Conference Activities
 
