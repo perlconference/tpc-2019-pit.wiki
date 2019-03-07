@@ -10,4 +10,4 @@ A quick note to the gentlemen: This isn’t for you, or about you. Enough said, 
 
 We’ll plan for plenty of room, but if you’re interested, RSVP here.
 
-* [[GeekRuthie]], plucky hostess and pot-stirrer _extraordinare_.
+* [GeekRuthie](https://hiruthie.me), plucky hostess and pot-stirrer _extraordinare_.
