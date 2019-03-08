@@ -8,3 +8,4 @@ Just so I have an idea of attendance, sign up here:
 
 * [[DrForr]] Your humble guide.
 * [[GeekRuthie]] unless !$energy_level;
+* [[oylenshpeegul]]
