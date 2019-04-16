@@ -2,3 +2,5 @@
 
 * [[DrForr]] Jun 15-22
 * [GeekRuthie](https://hiruthie.me) June 16-20
+* [IrishPebbles](https://twitter.com/irishpebbles) June 14-22
+* [ptolemarch](https://twitter.com/ptolemarch) June 14-22
