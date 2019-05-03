@@ -17,6 +17,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[CPAN Pull Request Challenge BOF]]
 * [[Origami BOF]]
 * [[Perl Mongeresses BOF]]
+* [[Glassblowing BOF]](?)
 
 ## Pre-Conference Activities
 
