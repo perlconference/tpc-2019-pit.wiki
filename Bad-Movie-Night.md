@@ -1,6 +1,6 @@
 Bad movie night is now on the schedule!  
 
-    https://sched.co/PJwh
+[https://sched.co/PJwh](https://sched.co/PJwh)
 
 RSVP kindly requested, but not required -- it helps us have an idea how many to expect.  Please RSVP by adding yourself to the event on the schedule page. 
 
