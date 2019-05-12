@@ -10,4 +10,8 @@ On the 22nd [Blown Glass Catch-All Bowls](https://www.pittsburghglasscenter.org/
 
 Interested:
 
-* DrForr (open except for the 16th when I'm giving a tutorial)
+* DrForr (open except for the 17th, though 16th is the tutorial I could just leave from there)
+* Lembark
+* Joan
+* Chris N.
+* Dave Jacoby
