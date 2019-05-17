@@ -1,0 +1,1 @@
+This is a page for the arrival dinner on Sunday night, June 16 at 7pm. I am researching places and will post info here. You can vote on venue and menu here as well. Uri
