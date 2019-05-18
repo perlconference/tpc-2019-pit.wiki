@@ -5,3 +5,4 @@
 * [IrishPebbles](https://twitter.com/irishpebbles) June 14-22
 * [Ptolemarch](https://twitter.com/ptolemarch) June 14-22
 * [CSJewell](https://twitter.com/CSJewellPerl) June 16-20
+* [waltman](https://twitter.com/walt_man) June 15-20
