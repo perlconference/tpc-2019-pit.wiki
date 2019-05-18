@@ -3,4 +3,5 @@ The Pittsburgh Pirates are hosting the Detroit Tigers on Tue. June 18 and Wed. J
 Sign up here:
 
 * [[Chris “Pudge” Nandor|http://github.com/pudge]]
+* [[Walt Mankowski|http://github.com/waltman]]
 
