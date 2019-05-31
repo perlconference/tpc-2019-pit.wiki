@@ -2,6 +2,7 @@
 
 ### Sunday, 16 June
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
+* 4:40 PM - Dave Rolsky :airplane: MSP
 * 10:53 PM - [CSJewell](https://curtisjewell.name) DL 1326 :airplane: SLC
 
 
