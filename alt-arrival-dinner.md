@@ -7,3 +7,4 @@ Please RSVP here:
 * Dave Rolsky
 * Huey-Ling Chen
 * [Todd Rinaldo](https://github.com/toddr)
+* Walt Mankowski
