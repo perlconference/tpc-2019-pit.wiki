@@ -6,4 +6,4 @@ Please RSVP here:
 
 * Dave Rolsky
 * Huey-Ling Chen
-* @toddr
+* [Todd Rinaldo](https://github.com/toddr)
