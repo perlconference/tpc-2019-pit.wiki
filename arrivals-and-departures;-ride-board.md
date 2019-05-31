@@ -11,3 +11,6 @@
 ### Thursday, 20 June
 * 7:50 AM - [CSJewell](https://curtisjewell.name) DL 2761 :airplane: SLC
 * 8:30 AM - [GeekRuthie](https://hiruthie.me) UA 3511 :airplane: IAH
+
+### Sunday, 23 June
+* 5:30 PM - Dave Rolsky :airplane: MSP
