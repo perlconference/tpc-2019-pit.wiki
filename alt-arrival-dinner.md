@@ -1,4 +1,4 @@
-We'll go to a vegan-friendly place for dinner. Suggestions are welcome:
+We'll go to a vegan-friendly place for dinner on Sunday evening. Suggestions are welcome:
 
 * ???
 
