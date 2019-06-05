@@ -11,3 +11,5 @@ Please RSVP here:
 * Huey-Ling Chen
 * [Todd Rinaldo](https://github.com/toddr)
 * Walt Mankowski
+* Sawyer X
+* Mickey Nasriachi
