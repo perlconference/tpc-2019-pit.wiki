@@ -1,5 +1,8 @@
 ## Arrivals
 
+### Saturday, 15 June
+* 12:05 pm DL 3609 [merlyn](http://twitter.com/merlyn) :airplane: MSP
+
 ### Sunday, 16 June
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
 * 4:40 PM - Dave Rolsky :airplane: MSP
@@ -11,6 +14,9 @@
 ### Thursday, 20 June
 * 7:50 AM - [CSJewell](https://curtisjewell.name) DL 2761 :airplane: SLC
 * 8:30 AM - [GeekRuthie](https://hiruthie.me) UA 3511 :airplane: IAH
+
+### Saturday, 21 June
+* 11:21 AM - [merlyn](http://twitter.com/merlyn) DL 2831 :airplane: ATL
 
 ### Sunday, 23 June
 * 5:30 PM - Dave Rolsky :airplane: MSP
