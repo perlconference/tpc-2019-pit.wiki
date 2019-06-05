@@ -7,3 +7,4 @@
 * [CSJewell](https://twitter.com/CSJewellPerl) June 16-20
 * [waltman](https://twitter.com/walt_man) June 15-20
 * Dave Rolsky June 16-23
+* [merlyn](https://twitter.com/merlyn) June 15-22
