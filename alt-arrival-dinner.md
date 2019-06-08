@@ -13,3 +13,4 @@ Please RSVP here:
 * Walt Mankowski
 * Sawyer X
 * Mickey Nasriachi
+* Jim Brandt
