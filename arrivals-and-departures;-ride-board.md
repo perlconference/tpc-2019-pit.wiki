@@ -7,9 +7,13 @@
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
 * 4:40 PM - Dave Rolsky :airplane: MSP
 * 10:53 PM - [CSJewell](https://curtisjewell.name) DL 1326 :airplane: SLC
+* 7:59 PM - [John Karr](http://techinfo.brainbuz.ort) The Pennsylvanian :train: PHL
 
 
 ## Departures
+
+### Wednesday, 19 June
+* 7:45 PM - [John Karr](http://techinfo.brainbuz.ort) DL 3864 :airplane: PHL
 
 ### Thursday, 20 June
 * 7:50 AM - [CSJewell](https://curtisjewell.name) DL 2761 :airplane: SLC
