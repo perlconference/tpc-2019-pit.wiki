@@ -1,7 +1,6 @@
 We'll go to a vegan-friendly place for dinner on Sunday evening. Suggestions are welcome:
 
-* [Bae Baes Kitchen](https://www.baebaes.kitchen/menu/)
-* [Prince of India](https://ordering.orders2.me/menu/57179565505ee9ee0f502394)
+* [Prince of India](https://www.princeofindiapittsburgh.com/)
 * [Onion Maiden](https://www.onionmaiden.com/)
 * [Apteka](https://aptekapgh.com) Vegan Polish food! But it's pretty far from the hotel, and I'm not sure how much seating they have.
 
