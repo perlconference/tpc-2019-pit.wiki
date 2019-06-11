@@ -1,5 +1,9 @@
 This is a page for the arrival dinner on Sunday night, June 16 at 7pm. I am researching places and will post info here. You can vote on venue and menu here as well. Uri
 
+Please RSVP here:
+
+* [Brian Kelly](https://github.com/briankelly13)
+
 It looks like most dining is at least a bit of a walk from the convention site. Here are a few, with walking distances.
 * [Sharp Edge Bistro](https://www.google.com/maps/place/Sharp+Edge+Bistro/@40.4428382,-79.9975101,17.25z/data=!4m12!1m6!3m5!1s0x8834f159045f4799:0x3f6bef3c1d9609f2!2sDoubleTree+by+Hilton+Hotel+%26+Suites+Pittsburgh+Downtown!8m2!3d40.4407277!4d-79.9937688!3m4!1s0x8834f1580730386d:0xeeaa6950ffdbbaf3!8m2!3d40.4439102!4d-79.9972071): 8 minutes
 * [Proper Brick Oven and Tap Room](https://www.google.com/maps/place/Proper+Brick+Oven+%26+Tap+Room/@40.442067,-79.9981558,18z/data=!4m22!1m16!4m15!1m6!1m2!1s0x8834f159045f4799:0x3f6bef3c1d9609f2!2sDoubleTree+by+Hilton+Hotel+%26+Suites+Pittsburgh+Downtown,+Bigelow+Square,+Pittsburgh,+PA!2m2!1d-79.9937688!2d40.4407277!1m6!1m2!1s0x8834f157cd3001bf:0xf4cc2f96ff726838!2sProper+Brick+Oven+%26+Tap+Room,+139+7th+St,+Pittsburgh,+PA+15222!2m2!1d-80.0002186!2d40.4435533!3e2!3m4!1s0x0:0xf4cc2f96ff726838!8m2!3d40.4435533!4d-80.0002185): 10 minutes
