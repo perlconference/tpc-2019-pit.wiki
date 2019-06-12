@@ -1,0 +1,1 @@
+* [As of 2019/06/12, rain all week. 👎 ](https://weather.com/weather/tenday/l/6edbe6f43ea5f01b5ce04bde2bf64d098511d4950e718605916e408bf8766b7b)
