@@ -1,7 +1,7 @@
-We'll go to a vegan-friendly place for dinner on Sunday evening. Suggestions are welcome:
+We'll go to [Double Wide Grill](https://doublewidegrill.com/) (Southside location) around 7pm.
 
-* [Prince of India](https://www.princeofindiapittsburgh.com/)
-* [Apteka](https://aptekapgh.com) Vegan Polish food! But it's pretty far from the hotel, and I'm not sure how much seating they have.
+Meet in the hotel lobby at 6:45pm.
+
 
 Please RSVP here:
 
