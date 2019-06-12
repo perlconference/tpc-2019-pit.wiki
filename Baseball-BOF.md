@@ -12,3 +12,4 @@ Sign up here:
 
 * [[Chris “Pudge” Nandor|http://github.com/pudge]]
 * [[Walt Mankowski|http://github.com/waltman]]
+* Matt Persico
