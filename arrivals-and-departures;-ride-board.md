@@ -4,6 +4,7 @@
 * 12:05 pm DL 3609 [merlyn](http://twitter.com/merlyn) :airplane: MSP
 
 ### Sunday, 16 June
+* 9:17 AM - [kid51](http://thenceforward.net/perl) DL 5164 :airplane: JFK
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
 * 4:40 PM - Dave Rolsky :airplane: MSP
 * 10:53 PM - [CSJewell](https://curtisjewell.name) DL 1326 :airplane: SLC
@@ -14,6 +15,7 @@
 
 ### Wednesday, 19 June
 * 7:45 PM - [John Karr](http://techinfo.brainbuz.ort) DL 3864 :airplane: PHL
+* 7:45 PM - [kid51](http://thenceforward.net/perl) DL 3864 :airplane: DTW
 
 ### Thursday, 20 June
 * 7:50 AM - [CSJewell](https://curtisjewell.name) DL 2761 :airplane: SLC
