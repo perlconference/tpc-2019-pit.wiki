@@ -3,6 +3,7 @@ This is a page for the arrival dinner on Sunday night, June 16 at 7pm. I am rese
 Please RSVP here:
 
 * [Brian Kelly](https://github.com/briankelly13)
+* [Chris Nandor](https://github.com/pudge)
 
 It looks like most dining is at least a bit of a walk from the convention site. Here are a few, with walking distances.
 * [Sharp Edge Bistro](https://www.google.com/maps/place/Sharp+Edge+Bistro/@40.4428382,-79.9975101,17.25z/data=!4m12!1m6!3m5!1s0x8834f159045f4799:0x3f6bef3c1d9609f2!2sDoubleTree+by+Hilton+Hotel+%26+Suites+Pittsburgh+Downtown!8m2!3d40.4407277!4d-79.9937688!3m4!1s0x8834f1580730386d:0xeeaa6950ffdbbaf3!8m2!3d40.4439102!4d-79.9972071): 8 minutes
