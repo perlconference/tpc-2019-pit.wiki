@@ -12,3 +12,4 @@ Please RSVP here:
 * Sawyer X
 * Mickey Nasriachi
 * Jim Brandt
+* Dave Jacoby (well > 60% chance)
