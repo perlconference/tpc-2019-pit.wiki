@@ -6,6 +6,7 @@
 ### Sunday, 16 June
 * 9:17 AM - [kid51](http://thenceforward.net/perl) DL 5164 :airplane: JFK
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
+* 1:22 PM - Matt Persico DL 6060 :airplane: [LGA](https://laguardiaairport.com/)
 * 4:40 PM - Dave Rolsky :airplane: MSP
 * 10:53 PM - [CSJewell](https://curtisjewell.name) DL 1326 :airplane: SLC
 * 7:59 PM - [John Karr](http://techinfo.brainbuz.ort) The Pennsylvanian :train: PHL
