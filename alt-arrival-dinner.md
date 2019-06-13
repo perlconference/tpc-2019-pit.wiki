@@ -13,3 +13,4 @@ Please RSVP here:
 * Mickey Nasriachi
 * Jim Brandt
 * Dave Jacoby (well > 60% chance)
+* [Chris White](https://github.com/cxw42) (CXW) (barring unexpected hiccups)
