@@ -5,7 +5,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [About Lightning Talks](https://perlconference.us/tpc-2019-pit/lightning-talks/)
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
-* [[Hallway++|Hallway++ - The informal talk track]]
+* [Hallway++](https://shadow.cat/blog/matt-s-trout/hwppna-2013/)
 
 ## Hackathons
 
