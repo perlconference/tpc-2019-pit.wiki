@@ -14,3 +14,5 @@ Please RSVP here:
 * Jim Brandt
 * Dave Jacoby (well > 60% chance)
 * [Chris White](https://github.com/cxw42) (CXW) (barring unexpected hiccups)
+* [Andrew Hewus Fresh](https://andrew.afresh1.com/)
+* Lisa Hewus Fresh
