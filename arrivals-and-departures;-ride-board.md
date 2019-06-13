@@ -1,5 +1,8 @@
 ## Arrivals
 
+### Friday, 14 June
+* 10:48 am AA 1637 [drforr](http://theperlfisher.com/) :airplane: SEA
+
 ### Saturday, 15 June
 * 12:05 pm DL 3609 [merlyn](http://twitter.com/merlyn) :airplane: MSP
 
