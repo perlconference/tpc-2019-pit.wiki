@@ -16,3 +16,4 @@ Please RSVP here:
 * [Chris White](https://github.com/cxw42) (CXW) (barring unexpected hiccups)
 * [Andrew Hewus Fresh](https://andrew.afresh1.com/)
 * Lisa Hewus Fresh
+* Janine Costanzo (assuming flight is on time)
