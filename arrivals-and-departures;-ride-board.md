@@ -5,6 +5,7 @@
 
 ### Saturday, 15 June
 * 12:05 pm DL 3609 [merlyn](http://twitter.com/merlyn) :airplane: MSP
+* 04:41 pm KL 6852 Abigail ✈️ AMS -> BRU -> JFK -> PIT
 
 ### Sunday, 16 June
 * 9:17 AM - [kid51](http://thenceforward.net/perl) DL 5164 :airplane: JFK
