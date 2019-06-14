@@ -4,6 +4,7 @@
 * 10:48 am AA 1637 [drforr](http://theperlfisher.com/) :airplane: SEA
 
 ### Saturday, 15 June
+* 09:48 AM [sparkeyg](http://twitter.com/sparkeyg) AA 1637 :airplane: ORD
 * 12:05 pm DL 3609 [merlyn](http://twitter.com/merlyn) :airplane: MSP
 * 1:59 pm JetBlue 1585 Uri Guttman :airplane: BOS
 * 04:41 pm KL 6852 Abigail ✈️ AMS -> BRU -> JFK -> PIT
@@ -22,6 +23,7 @@
 ### Wednesday, 19 June
 * 7:45 PM - [John Karr](http://techinfo.brainbuz.ort) DL 3864 :airplane: PHL
 * 7:45 PM - [kid51](http://thenceforward.net/perl) DL 3864 :airplane: DTW
+* 8:35 PM - [sparkeyg](http://twitter.com/sparkeyg) AA 3520 :airplane: ORD
 
 ### Thursday, 20 June
 * 7:50 AM - [CSJewell](https://curtisjewell.name) DL 2761 :airplane: SLC
