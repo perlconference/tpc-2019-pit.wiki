@@ -1,6 +1,6 @@
-We'll go to [Double Wide Grill](https://doublewidegrill.com/) (Southside location) around 7pm.
+We'll have a reservation at [Double Wide Grill](https://doublewidegrill.com/) (Southside location) for 7pm.
 
-Meet in the hotel lobby at 6:45pm.
+Meet in the hotel lobby at 6:40pm.
 
 
 Please RSVP here:
