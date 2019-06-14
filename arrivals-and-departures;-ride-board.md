@@ -5,6 +5,7 @@
 
 ### Saturday, 15 June
 * 12:05 pm DL 3609 [merlyn](http://twitter.com/merlyn) :airplane: MSP
+* 1:59 pm JetBlue 1585 Uri :airplane: BOS
 * 04:41 pm KL 6852 Abigail ✈️ AMS -> BRU -> JFK -> PIT
 
 ### Sunday, 16 June
@@ -26,6 +27,7 @@
 * 7:50 AM - [CSJewell](https://curtisjewell.name) DL 2761 :airplane: SLC
 * 8:30 AM - [GeekRuthie](https://hiruthie.me) UA 3511 :airplane: IAH
 * 9:15 AM - Matt Persico DL 6121 :airplane: [LGA](https://laguardiaairport.com/)
+* 10:37 am - Uri Guttman Jetblue 1486 :airplane: BOS
 
 ### Saturday, 21 June
 * 11:21 AM - [merlyn](http://twitter.com/merlyn) DL 2831 :airplane: ATL
