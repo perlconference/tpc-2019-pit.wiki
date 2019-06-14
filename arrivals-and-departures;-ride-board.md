@@ -5,7 +5,7 @@
 
 ### Saturday, 15 June
 * 12:05 pm DL 3609 [merlyn](http://twitter.com/merlyn) :airplane: MSP
-* 1:59 pm JetBlue 1585 Uri :airplane: BOS
+* 1:59 pm JetBlue 1585 Uri Guttman :airplane: BOS
 * 04:41 pm KL 6852 Abigail ✈️ AMS -> BRU -> JFK -> PIT
 
 ### Sunday, 16 June
