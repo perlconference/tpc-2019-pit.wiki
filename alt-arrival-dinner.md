@@ -17,4 +17,4 @@ Please RSVP here:
 * [Andrew Hewus Fresh](https://andrew.afresh1.com/)
 * Lisa Hewus Fresh
 * Janine Costanzo (assuming flight is on time)
-* Kevin Lenzo
+* Kevin Lenzo (meet you there at 7)
