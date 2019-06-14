@@ -1,4 +1,8 @@
-This is a page for the arrival dinner on Sunday night, June 16 at 7pm. I am researching places and will post info here. You can vote on venue and menu here as well. Uri
+This is a page for the arrival dinner on Sunday night, June 16 at 7pm. 
+My selection is the Rivers casino [Grand View Buffet](https://www.riverscasino.com/pittsburgh/dining/grand-view-buffet)
+It is a couple of stops on the subway and 18 minutes total according to google
+[Subway map](https://www.google.com/maps/dir/DoubleTree+by+Hilton+Hotel+%26+Suites+Pittsburgh+Downtown,+1+Bigelow+Square,+Pittsburgh,+PA+15219/Rivers+Casino+Pittsburgh,+777+Casino+Dr,+Pittsburgh,+PA+15212/@40.443947,-80.0168818,15z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x8834f159045f4799:0x3f6bef3c1d9609f2!2m2!1d-79.9937688!2d40.4407277!1m5!1m1!1s0x8834f41d799313c1:0x2ad8c177131aa372!2m2!1d-80.0224852!2d40.4473923!3e3)
+
 
 Please RSVP here:
 
@@ -7,6 +11,7 @@ Please RSVP here:
 * [Matthew Persico](https://github.com/matthewpersico)
 * Theo van Hoesel
 * [Randal Schwartz](https://github.com/randalschwartz)
+* [Uri Guttman]
 
 It looks like most dining is at least a bit of a walk from the convention site. Here are a few, with walking distances.
 * [Sharp Edge Bistro](https://www.google.com/maps/place/Sharp+Edge+Bistro/@40.4428382,-79.9975101,17.25z/data=!4m12!1m6!3m5!1s0x8834f159045f4799:0x3f6bef3c1d9609f2!2sDoubleTree+by+Hilton+Hotel+%26+Suites+Pittsburgh+Downtown!8m2!3d40.4407277!4d-79.9937688!3m4!1s0x8834f1580730386d:0xeeaa6950ffdbbaf3!8m2!3d40.4439102!4d-79.9972071): 8 minutes
