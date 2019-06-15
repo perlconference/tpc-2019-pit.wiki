@@ -19,3 +19,4 @@ Please RSVP here:
 * Janine Costanzo (assuming flight is on time)
 * Kevin Lenzo (meet you there at 7)
 * Mike Fragassi
+* [Brian Kelly](https://github.com/briankelly13)
