@@ -10,3 +10,6 @@
 * Dave Rolsky June 16-23
 * [merlyn](https://twitter.com/merlyn) June 15-22
 * Matt Persico June 16-20
+
+# Pittsburgh Marriott City Center
+* Jordan M. Adler June 16-21
