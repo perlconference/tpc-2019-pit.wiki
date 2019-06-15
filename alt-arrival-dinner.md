@@ -18,3 +18,4 @@ Please RSVP here:
 * Lisa Hewus Fresh
 * Janine Costanzo (assuming flight is on time)
 * Kevin Lenzo (meet you there at 7)
+* Mike Fragassi
