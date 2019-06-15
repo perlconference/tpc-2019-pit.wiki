@@ -14,6 +14,7 @@
 * 9:17 AM - [kid51](http://thenceforward.net/perl) DL 5164 :airplane: JFK
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
 * 1:22 PM - Matt Persico DL 6060 :airplane: [LGA](https://laguardiaairport.com/)
+* 3:52 PM - [Chris “Pudge” Nandor](http://twitter.com/pudgenet/) UA 648 ✈️ DEN
 * 4:40 PM - Dave Rolsky :airplane: MSP
 * 7:59 PM - [John Karr](http://techinfo.brainbuz.ort) The Pennsylvanian :train: PHL
 * 10:27 PM - Jordan M. Adler :airplane: ATH -> IST -> YYZ -> PIT
@@ -31,6 +32,9 @@
 * 8:30 AM - [GeekRuthie](https://hiruthie.me) UA 3511 :airplane: IAH
 * 9:15 AM - Matt Persico DL 6121 :airplane: [LGA](https://laguardiaairport.com/)
 * 10:37 am - Uri Guttman Jetblue 1486 :airplane: BOS
+
+### Friday, 21 June
+* 4:43 PM - [Chris “Pudge” Nandor](http://pudge.net/) UA 709 ✈️ DEN
 
 ### Saturday, 21 June
 * 11:15 AM - [karupanerura](https://karupas.org/) NH 7441 :airplane: PIT -> ORD -> NRT
