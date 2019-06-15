@@ -12,7 +12,6 @@ Uri
 
 Please RSVP here (or just show up in the lobby by 6:30):
 
-* [Brian Kelly](https://github.com/briankelly13)
 * [Chris Nandor](https://github.com/pudge)
 * [Matthew Persico](https://github.com/matthewpersico)
 * Theo van Hoesel
