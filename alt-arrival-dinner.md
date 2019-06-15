@@ -1,4 +1,4 @@
-We'll have a reservation at [Double Wide Grill](https://doublewidegrill.com/) (Southside location) for 7pm.
+We have a reservation at [Double Wide Grill](https://doublewidegrill.com/) (Southside location) for 7pm.
 
 Meet in the hotel lobby at 6:40pm.
 
