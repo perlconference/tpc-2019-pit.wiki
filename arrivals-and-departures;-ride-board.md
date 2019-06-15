@@ -2,6 +2,7 @@
 
 ### Friday, 14 June
 * 10:48 am AA 1637 [drforr](http://theperlfisher.com/) :airplane: SEA
+* 08:44 pm NH 7584 [karupanerura](https://karupas.org/) :airplane: NRT -> ORD -> PIT
 
 ### Saturday, 15 June
 * 09:48 AM [sparkeyg](http://twitter.com/sparkeyg) AA 1637 :airplane: ORD
@@ -32,6 +33,7 @@
 * 10:37 am - Uri Guttman Jetblue 1486 :airplane: BOS
 
 ### Saturday, 21 June
+* 11:15 AM - [karupanerura](https://karupas.org/) NH 7441 :airplane: PIT -> ORD -> NRT
 * 11:21 AM - [merlyn](http://twitter.com/merlyn) DL 2831 :airplane: ATL
 * 5:30 PM - Jordan M. Adler :airplane: PIT -> SFO
 * 06:05 PM - Abigail KL 7742 ✈️ PIT -> DTW -> AMS
