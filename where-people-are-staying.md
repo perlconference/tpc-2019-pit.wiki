@@ -10,7 +10,7 @@
 * Dave Rolsky June 16-23
 * [merlyn](https://twitter.com/merlyn) June 15-22
 * Matt Persico June 16-20
-* [Chris “Pudge” Nandor](https://twitter.com/pudgenet) June 16-21
+* [Chris “Pudge” Nandor](http://pudge.net/) June 16-21
 
 # Pittsburgh Marriott City Center
 * Jordan M. Adler June 16-21
