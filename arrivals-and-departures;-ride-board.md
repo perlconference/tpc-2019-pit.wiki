@@ -14,7 +14,7 @@
 * 9:17 AM - [kid51](http://thenceforward.net/perl) DL 5164 :airplane: JFK
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
 * 1:22 PM - Matt Persico DL 6060 :airplane: [LGA](https://laguardiaairport.com/)
-* 3:52 PM - [Chris “Pudge” Nandor](http://twitter.com/pudgenet/) UA 648 ✈️ DEN
+* 3:52 PM - [Chris “Pudge” Nandor](http://pudge.net/) UA 648 ✈️ DEN
 * 4:40 PM - Dave Rolsky :airplane: MSP
 * 7:59 PM - [John Karr](http://techinfo.brainbuz.ort) The Pennsylvanian :train: PHL
 * 10:27 PM - Jordan M. Adler :airplane: ATH -> IST -> YYZ -> PIT
