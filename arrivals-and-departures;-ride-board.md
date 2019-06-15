@@ -14,9 +14,9 @@
 * 1:21 PM - [GeekRuthie](https://hiruthie.me) UA 5412 :airplane: IAH
 * 1:22 PM - Matt Persico DL 6060 :airplane: [LGA](https://laguardiaairport.com/)
 * 4:40 PM - Dave Rolsky :airplane: MSP
-* 10:53 PM - [CSJewell](https://curtisjewell.name) DL 1326 :airplane: SLC
 * 7:59 PM - [John Karr](http://techinfo.brainbuz.ort) The Pennsylvanian :train: PHL
-
+* 10:27 PM - Jordan M. Adler :airplane: ATH -> IST -> YYZ -> PIT
+* 10:53 PM - [CSJewell](https://curtisjewell.name) DL 1326 :airplane: SLC
 
 ## Departures
 
@@ -33,6 +33,7 @@
 
 ### Saturday, 21 June
 * 11:21 AM - [merlyn](http://twitter.com/merlyn) DL 2831 :airplane: ATL
+* 5:30 PM - Jordan M. Adler :airplane: PIT -> SFO
 * 06:05 PM - Abigail KL 7742 ✈️ PIT -> DTW -> AMS
 
 ### Sunday, 23 June
