@@ -34,6 +34,7 @@
 * 10:37 am - Uri Guttman Jetblue 1486 :airplane: BOS
 
 ### Friday, 21 June
+* 1:48 PM - Grangaard AA 5577 ✈️ CLT : AA 707 ✈️ LA
 * 4:43 PM - [Chris “Pudge” Nandor](http://pudge.net/) UA 709 ✈️ DEN
 
 ### Saturday, 21 June
