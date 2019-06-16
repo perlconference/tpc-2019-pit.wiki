@@ -14,7 +14,7 @@ Please RSVP here (or just show up in the lobby by 6:30):
 
 * [Chris Nandor](https://github.com/pudge)
 * [Matthew Persico](https://github.com/matthewpersico)
-* Theo van Hoesel
+* [Theo van Hoesel](https://github.com/vanHoesel)
 * [Randal Schwartz](https://github.com/randalschwartz)
 * Uri Guttman
 * [kid51](https://github.com/jkeenan)
