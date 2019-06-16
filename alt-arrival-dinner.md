@@ -8,7 +8,6 @@ Please RSVP here:
 1. Dave Rolsky
 1. Huey-Ling Chen
 1. [Todd Rinaldo](https://github.com/toddr)
-1. Walt Mankowski
 1. Sawyer X
 1. Mickey Nasriachi
 1. Jim Brandt
