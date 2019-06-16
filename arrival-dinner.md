@@ -22,4 +22,5 @@ Please RSVP here (or just show up in the lobby by 6:30):
 * [Robert Blackwell](https://github.com/rblackwe) Woot! I can walk from my house. 
 * [Henry Van Styn](https://github.com/vanstyn)
 * [Bruce Gray](https://github.com/Util) and Sarah Gray
+* [Bulk88](https://github.com/bulk88)
 
