@@ -13,7 +13,7 @@ Please RSVP here:
 * Mickey Nasriachi
 * Jim Brandt
 * Dave Jacoby (well > 60% chance)
-* [Chris White](https://github.com/cxw42) (CXW) (barring unexpected hiccups)
+* [Chris White](https://github.com/cxw42) (CXW) (barring unexpected hiccups) (meet you at the restaurant)
 * [Andrew Hewus Fresh](https://andrew.afresh1.com/)
 * Lisa Hewus Fresh
 * Janine Costanzo (assuming flight is on time)
