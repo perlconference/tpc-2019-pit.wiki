@@ -19,3 +19,4 @@ Please RSVP here (or just show up in the lobby by 6:30):
 * Uri Guttman
 * [kid51](https://github.com/jkeenan)
 * [M. Scott Ford](https://github.com/mscottford)
+* [Robert Blackwell](https://github.com/rblackwe)
