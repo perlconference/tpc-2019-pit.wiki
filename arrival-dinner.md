@@ -17,6 +17,5 @@ Please RSVP here (or just show up in the lobby by 6:30):
 * Theo van Hoesel
 * [Randal Schwartz](https://github.com/randalschwartz)
 * Uri Guttman
-* [kid51](https://github.com/
+* [kid51](https://github.com/jkeenan)
 * [M. Scott Ford](https://github.com/mscottford)
-
