@@ -20,3 +20,5 @@ Please RSVP here (or just show up in the lobby by 6:30):
 * [kid51](https://github.com/jkeenan)
 * [M. Scott Ford](https://github.com/mscottford)
 * [Robert Blackwell](https://github.com/rblackwe) Woot! I can walk from my house. 
+* [Henry Van Styn](https://github.com/vanstyn)
+
