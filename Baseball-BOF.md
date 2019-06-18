@@ -12,3 +12,4 @@ Sign up here:
 * [[Walt Mankowski|http://github.com/waltman]]
 * Matt Persico
 * Andrew Grangaard
+* Abigail
