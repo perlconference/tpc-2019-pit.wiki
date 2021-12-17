@@ -1,11 +1,10 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
-* [TPC 2019 Home Page](http://www.perlconference.us/tpc-2019-pit/)
+* [TPC 2019 Home Page](https://perlconference.us/tprc-2022-hou/)
 * [[Topics we’d love to see|Topics we’d love to see]]
-* [About Lightning Talks](https://perlconference.us/tpc-2019-pit/lightning-talks/)
+* [About Lightning Talks](https://perlconference.us/tprc-2022-hou/lightning-talks/)
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
-* [Hallway++](https://shadow.cat/blog/matt-s-trout/hwppna-2013/)
 
 ## Hackathons
 
@@ -14,14 +13,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting! And don't forget to email admin@perlconference.us if you want to be on the official schedule!
 
 * [[Bad Movie Night]]
-* [[Perl 6 BOF]]
 * [[CPAN Pull Request Challenge BOF]]
-* [[Origami BOF]]
-* [[Perl Mongeresses BOF]]
-* [[Glassblowing BOF]] (?)
-* [[Baseball BOF]] (Pirates vs. Tigers, Wed)
-* [[Rock Climbing BOF]]
-* [[Karaoke BOF]]
 
 ## Pre-Conference Activities
 
@@ -52,4 +44,4 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Conference Venue and Parking Near Conference Center|Conference-Venue-and-Parking-Near-Conference-Center]]
 * [[Weather]]
 * [[Transportation Alerts|Transportation-Alerts]]
-* [[Pittsburgh maps|PIT-maps]]
+* [[Houston maps|HOU-maps]]
